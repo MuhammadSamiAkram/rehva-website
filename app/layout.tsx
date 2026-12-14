@@ -11,6 +11,10 @@ const jost = Jost({ subsets: ["latin"], variable: "--font-jost" });
 export const metadata: Metadata = {
   title: { default: `${site.name} | ${site.tagline}`, template: `%s | ${site.name}` },
   description: site.description,
+  icons: {
+    icon: "/images/rehva-logo.png",
+    apple: "/images/rehva-logo.png",
+  },
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {

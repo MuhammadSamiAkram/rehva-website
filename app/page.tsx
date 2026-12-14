@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { hero, statement } from "@/config/home";
+import { hero, photoPromise, statement } from "@/config/home";
 import { products } from "@/data/products";
 import ProductCard from "@/components/ProductCard";
 import ProductImage from "@/components/ProductImage";
@@ -17,6 +17,16 @@ export default function Home() {
         </div>
         <div className="aspect-[4/5] bg-stone">
           <ProductImage name="Hero photo" tone="#C9D3C4" src={hero.image ?? undefined} />
+        </div>
+      </section>
+
+      <section className="mx-auto mt-12 max-w-7xl px-5">
+        <div className="grid gap-3 border border-stone bg-stone px-6 py-7 md:grid-cols-[1fr_1.2fr] md:items-center md:px-10 md:py-8">
+          <div>
+            <p className="text-xs uppercase tracking-[0.18em] text-brand">Our promise</p>
+            <h2 className="mt-2 font-display text-3xl md:text-4xl">{photoPromise.title}</h2>
+          </div>
+          <p className="max-w-2xl text-sm leading-relaxed text-muted md:text-base">{photoPromise.body}</p>
         </div>
       </section>
 

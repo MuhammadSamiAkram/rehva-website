@@ -1,3 +1,4 @@
+import Image from "next/image";
 import Link from "next/link";
 import { footerNav } from "@/config/navigation";
 import { site } from "@/config/site";
@@ -7,7 +8,9 @@ export default function Footer() {
     <footer className="mt-24 border-t border-stone">
       <div className="mx-auto flex max-w-7xl flex-col gap-8 px-5 py-12 md:flex-row md:justify-between">
         <div>
-          <p className="font-display text-3xl">{site.name}</p>
+          <Link href="/" className="relative block h-20 w-20 overflow-hidden rounded-full" aria-label={`${site.name} home`}>
+            <Image src="/images/rehva-logo.png" alt="" fill sizes="80px" className="object-cover" />
+          </Link>
           <p className="mt-2 max-w-xs text-sm text-muted">{site.tagline}</p>
         </div>
         <nav className="flex flex-col gap-2 text-sm" aria-label="Footer">

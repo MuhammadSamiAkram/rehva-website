@@ -2,12 +2,12 @@
 
 /* Design settings live here. Change a colour once, it changes everywhere. */
 @theme {
-  --color-paper: #fbfaf8;
-  --color-ink: #1b1f1c;
-  --color-brand: #1f3a2e;
-  --color-stone: #ece8e1;
+  --color-paper: #fff8f8;
+  --color-ink: #211a1b;
+  --color-brand: #2a1e21;
+  --color-stone: #f5e5e7;
   --color-gold: #b08d4f;
-  --color-muted: #6b6f6a;
+  --color-muted: #76696b;
   --font-display: var(--font-cormorant), Georgia, serif;
   --font-body: var(--font-jost), system-ui, sans-serif;
 }

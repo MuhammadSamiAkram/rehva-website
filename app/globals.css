@@ -1,0 +1,21 @@
+@import "tailwindcss";
+
+/* Design settings live here. Change a colour once, it changes everywhere. */
+@theme {
+  --color-paper: #fbfaf8;
+  --color-ink: #1b1f1c;
+  --color-brand: #1f3a2e;
+  --color-stone: #ece8e1;
+  --color-gold: #b08d4f;
+  --color-muted: #6b6f6a;
+  --font-display: var(--font-cormorant), Georgia, serif;
+  --font-body: var(--font-jost), system-ui, sans-serif;
+}
+
+html { scroll-behavior: smooth; }
+body { background: var(--color-paper); color: var(--color-ink); font-family: var(--font-body); -webkit-font-smoothing: antialiased; }
+:focus-visible { outline: 2px solid var(--color-brand); outline-offset: 3px; }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { transition: none !important; animation: none !important; scroll-behavior: auto !important; }
+}
